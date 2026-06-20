@@ -1,0 +1,6 @@
+{
+  "name": "VaultKeep",
+  "description": "A beautifully designed Android-first web application for organizing sermons and teaching documents, featuring AI text transformation, real-time folder syncing, and an emotional UI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
